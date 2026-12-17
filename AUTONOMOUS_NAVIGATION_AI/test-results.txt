@@ -1,0 +1,101 @@
+Raven_v3 module test report
+Started: 2026-12-17T09:32:39.798720+00:00
+Repository: /workspaces/Raven_v3
+
+
+=== 00_PROJECT_CONFIGURATION ===
+
+$ /usr/local/python/3.14.2/bin/python3.14 tools/validate_config.py
+
+Configuration valid: active ultrasonic profile=12; loaded 11 configuration documents.
+$ /usr/local/python/3.14.2/bin/python3.14 -m unittest discover -s tests -v
+
+test_both_ultrasonic_profiles_remain_available (test_project_config.ProjectConfigurationTests.test_both_ultrasonic_profiles_remain_available) ... ok
+test_default_configuration_loads (test_project_config.ProjectConfigurationTests.test_default_configuration_loads) ... ok
+test_invalid_active_profile_is_rejected (test_project_config.ProjectConfigurationTests.test_invalid_active_profile_is_rejected) ... ok
+test_missing_configuration_is_rejected (test_project_config.ProjectConfigurationTests.test_missing_configuration_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
+
+=== 01_SENSOR_ACQUISITION ===
+
+$ /home/codespace/.cargo/bin/cargo test --all-targets
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running unittests src/lib.rs (target/debug/build/sensor_acquisition/75c0db10b2b8ee16/out/sensor_acquisition-75c0db10b2b8ee16)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/sensor_acquisition/d6dced33631b92d0/out/sensor_acquisition-d6dced33631b92d0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/integration_tests.rs (target/debug/build/sensor_acquisition/f9b34dc8ccce1b8a/out/integration_tests-f9b34dc8ccce1b8a)
+
+running 6 tests
+test creates_sequence_numbered_readings ... ok
+test detects_stale_readings ... ok
+test dummy_device_interfaces_operate_without_hardware ... ok
+test marks_out_of_range_ultrasonic_reading_invalid ... ok
+test loads_active_12_sensor_profile ... ok
+test rejects_empty_ultrasonic_sensor_id ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== 02_DATA_PREPROCESSING ===
+
+$ /home/codespace/.cargo/bin/cargo test --all-targets
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running unittests src/lib.rs (target/debug/build/data_preprocessing/1b400a01166672ff/out/data_preprocessing-1b400a01166672ff)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/data_preprocessing/618c603c434c3866/out/data_preprocessing-618c603c434c3866)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/integration_tests.rs (target/debug/build/data_preprocessing/f4ce642d33b86225/out/integration_tests-f4ce642d33b86225)
+
+running 6 tests
+test coordinate_transform_is_explicit ... ok
+test filters_remove_finite_noise ... ok
+test linear_calibration_rejects_out_of_range_input ... ok
+test range_normalization_is_bounded ... ok
+test synchronization_rejects_readings_outside_tolerance ... ok
+test validation_rejects_stale_failed_and_out_of_range_readings ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== 03_DATASET_ENGINEERING ===
+
+$ /usr/local/python/3.14.2/bin/python3.14 -m unittest discover -s tests -v
+
+test_dataset_version_manifest (test_dataset_engineering.DatasetEngineeringTests.test_dataset_version_manifest) ... ok
+test_deterministic_split_is_reproducible (test_dataset_engineering.DatasetEngineeringTests.test_deterministic_split_is_reproducible) ... ok
+test_duplicate_record_ids_are_rejected (test_dataset_engineering.DatasetEngineeringTests.test_duplicate_record_ids_are_rejected) ... ok
+test_jsonl_round_trip (test_dataset_engineering.DatasetEngineeringTests.test_jsonl_round_trip) ... ok
+test_labeling_and_seeded_augmentation (test_dataset_engineering.DatasetEngineeringTests.test_labeling_and_seeded_augmentation) ... ok
+test_schema_and_validation (test_dataset_engineering.DatasetEngineeringTests.test_schema_and_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
+
+=== Test summary ===
+All implemented module tests passed.
+Note: these are module tests; trained vision or RL model inference tests are not available until those models are implemented.
+Result: PASSED
+Finished: 2026-12-17T09:32:40.134555+00:00

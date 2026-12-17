@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Test runner
+
+- Added a root-level runner for all currently implemented module validation
+  and test commands.
+
 ### Module 00 — Project Configuration
 
 - Added validated JSON configuration for system, cameras, IMU,
@@ -30,3 +35,11 @@
 - Added timestamp synchronization and stale-reading validation.
 - Added explicit 2-D frame transforms.
 - Added 6 passing Rust integration tests.
+
+### Module 03 — Dataset Engineering
+
+- Added an immutable sensor dataset record schema.
+- Added JSONL collection and deterministic SHA-256 dataset splitting.
+- Added labeling, seeded numeric augmentation, validation, and version manifests.
+- Added dummy dataset generation and validation tools.
+- Added 6 passing Python unit tests.
