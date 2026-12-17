@@ -1,0 +1,9 @@
+[package]
+name = "data_preprocessing"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+sensor_acquisition = { path = "../01_SENSOR_ACQUISITION" }

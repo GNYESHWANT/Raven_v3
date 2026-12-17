@@ -12,7 +12,8 @@ The project is implemented modularly under
 |---|---|
 | 00 — Project Configuration | Implemented and tested |
 | 01 — Sensor Acquisition | Implemented and tested |
-| 02–19 | Pending |
+| 02 — Data Preprocessing | Implemented and tested |
+| 03–19 | Pending |
 
 ## Run Module 00 validation
 

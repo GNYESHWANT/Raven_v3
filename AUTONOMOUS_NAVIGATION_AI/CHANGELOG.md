@@ -21,3 +21,12 @@
 - Added active ultrasonic profile loading with the updated GY sensor IDs.
 - Added independent camera, ultrasonic, IMU, and potentiometer interfaces.
 - Added 6 passing Rust integration tests.
+
+### Module 02 — Data Preprocessing
+
+- Added Rust linear and potentiometer calibration.
+- Added moving-average and median filtering with non-finite-value rejection.
+- Added bounded range normalization.
+- Added timestamp synchronization and stale-reading validation.
+- Added explicit 2-D frame transforms.
+- Added 6 passing Rust integration tests.
