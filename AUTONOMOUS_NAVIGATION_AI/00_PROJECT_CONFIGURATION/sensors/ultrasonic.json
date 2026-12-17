@@ -9,7 +9,7 @@
       "sensor_ids": [
         "ultrasonic_01", "ultrasonic_02", "ultrasonic_03", "ultrasonic_04",
         "ultrasonic_05", "ultrasonic_06", "ultrasonic_07", "ultrasonic_08",
-        "ultrasonic_09", "ultrasonic_10", "ultrasonic_11", "ultrasonic_12"
+        "ultrasonic_09", "ultrasonic_10", "ultrasonic_GY_11", "ultrasonic_GY_12"
       ],
       "side_counts": null
     },
@@ -24,8 +24,8 @@
       "gy_meaning": "unconfirmed",
       "sensor_models": "not_assigned",
       "sensor_ids": [
-        "ultrasonic_front_01", "ultrasonic_front_02", "ultrasonic_front_03",
-        "ultrasonic_front_04", "ultrasonic_front_05",
+        "ultrasonic_front_01", "ultrasonic_front_GY_02", "ultrasonic_front_03",
+        "ultrasonic_front_GY_04", "ultrasonic_front_05",
         "ultrasonic_rear_01", "ultrasonic_rear_02", "ultrasonic_rear_03",
         "ultrasonic_right_01", "ultrasonic_right_02", "ultrasonic_right_03", "ultrasonic_right_04",
         "ultrasonic_left_01", "ultrasonic_left_02", "ultrasonic_left_03", "ultrasonic_left_04"

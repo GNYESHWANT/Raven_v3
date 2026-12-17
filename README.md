@@ -11,7 +11,8 @@ The project is implemented modularly under
 | Module | Status |
 |---|---|
 | 00 — Project Configuration | Implemented and tested |
-| 01–19 | Pending |
+| 01 — Sensor Acquisition | Implemented and tested |
+| 02–19 | Pending |
 
 ## Run Module 00 validation
 
@@ -19,6 +20,14 @@ The project is implemented modularly under
 cd AUTONOMOUS_NAVIGATION_AI/00_PROJECT_CONFIGURATION
 python3 tools/validate_config.py
 python3 -m unittest discover -s tests -v
+```
+
+## Run Module 01 validation
+
+```bash
+cd AUTONOMOUS_NAVIGATION_AI/01_SENSOR_ACQUISITION
+cargo test --all-targets
+cargo run
 ```
 
 See [Module 00 documentation](AUTONOMOUS_NAVIGATION_AI/00_PROJECT_CONFIGURATION/README.md)
