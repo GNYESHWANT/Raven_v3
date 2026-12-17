@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "measurement_units": "m",
+  "profiles": {
+    "12": {
+      "sensor_count": 12,
+      "mounting_status": "unconfirmed",
+      "layout": null,
+      "sensor_ids": [
+        "ultrasonic_01", "ultrasonic_02", "ultrasonic_03", "ultrasonic_04",
+        "ultrasonic_05", "ultrasonic_06", "ultrasonic_07", "ultrasonic_08",
+        "ultrasonic_09", "ultrasonic_10", "ultrasonic_11", "ultrasonic_12"
+      ],
+      "side_counts": null
+    },
+    "16": {
+      "sensor_count": 16,
+      "mounting_status": "intended_layout_unconfirmed",
+      "front_count": 5,
+      "rear_count": 3,
+      "right_count": 4,
+      "left_count": 4,
+      "front_notation": ["HC", "GY", "HC", "GY", "HC"],
+      "gy_meaning": "unconfirmed",
+      "sensor_models": "not_assigned",
+      "sensor_ids": [
+        "ultrasonic_front_01", "ultrasonic_front_02", "ultrasonic_front_03",
+        "ultrasonic_front_04", "ultrasonic_front_05",
+        "ultrasonic_rear_01", "ultrasonic_rear_02", "ultrasonic_rear_03",
+        "ultrasonic_right_01", "ultrasonic_right_02", "ultrasonic_right_03", "ultrasonic_right_04",
+        "ultrasonic_left_01", "ultrasonic_left_02", "ultrasonic_left_03", "ultrasonic_left_04"
+      ],
+      "layout": "front/rear/right/left counts documented; exact mounting angles pending"
+    }
+  }
+}

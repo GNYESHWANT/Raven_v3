@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "platform": "development_pc",
+  "operating_systems": ["Linux", "Windows"],
+  "runtime_roles": ["simulation", "python_visual_ml", "rust_training", "integration"],
+  "hardware_required": false
+}

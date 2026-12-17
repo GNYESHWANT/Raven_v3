@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "camera_ids": ["front", "rear", "left", "right"],
+  "configuration_per_camera": [
+    "device_id",
+    "resolution",
+    "frame_rate",
+    "camera_matrix",
+    "distortion_coefficients",
+    "camera_to_robot_transform",
+    "enabled"
+  ],
+  "cameras": {
+    "front": {"enabled": false, "device_id": null, "resolution": null, "frame_rate": null},
+    "rear": {"enabled": false, "device_id": null, "resolution": null, "frame_rate": null},
+    "left": {"enabled": false, "device_id": null, "resolution": null, "frame_rate": null},
+    "right": {"enabled": false, "device_id": null, "resolution": null, "frame_rate": null}
+  },
+  "calibration_status": "unconfirmed"
+}

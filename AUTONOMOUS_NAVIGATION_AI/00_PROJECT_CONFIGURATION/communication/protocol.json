@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "transport": "tcp_ip",
+  "serialization": "protobuf",
+  "python_role": "perception_producer",
+  "rust_role": "observation_and_navigation_consumer",
+  "framing": "length_prefixed",
+  "heartbeat_required": true,
+  "reconnection_required": true,
+  "bounded_queues_required": true,
+  "message_types": [
+    "visual_detections",
+    "object_tracking",
+    "obstacle_predictions",
+    "sensor_health",
+    "navigation_observation",
+    "navigation_status",
+    "system_heartbeat"
+  ]
+}

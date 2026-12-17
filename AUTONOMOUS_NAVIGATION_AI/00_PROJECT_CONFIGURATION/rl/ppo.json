@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "algorithm": "PPO",
+  "initial_action_space": "discrete",
+  "observation_dimension": null,
+  "observation_dimension_status": "pending sensor and feature schema verification",
+  "training_backend": "rust_burn",
+  "python_hidden_training_backend": false,
+  "actions": [
+    "stop",
+    "slow",
+    "normal_speed",
+    "left",
+    "slight_left",
+    "forward",
+    "slight_right",
+    "right",
+    "right_turn"
+  ]
+}

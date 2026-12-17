@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "modes": ["destination", "free_roaming", "predefined_route"],
+  "initial_mode": "free_roaming",
+  "mode_switching": {
+    "controlled": true,
+    "requires_safety_validation": true,
+    "requires_navigation_idle": true
+  }
+}

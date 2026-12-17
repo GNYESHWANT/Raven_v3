@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "sensor_id": "imu_mpu6050",
+  "sensor_model": "MPU6050",
+  "interface": "pending_hardware_verification",
+  "accelerometer_bias": null,
+  "gyroscope_bias": null,
+  "calibration_status": "uncalibrated",
+  "coordinate_frame": "robot/imu",
+  "units": {
+    "accelerometer": "m/s^2",
+    "gyroscope": "rad/s",
+    "orientation": "rad"
+  }
+}

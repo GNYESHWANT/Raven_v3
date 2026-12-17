@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "controller_model": "STM32F407VET6",
+  "architecture": "master_slave",
+  "status": "protocol_unconfirmed",
+  "transports": {
+    "usb_uart": {"enabled": false, "port": null, "baud_rate": null},
+    "can": {"enabled": false, "interface": null, "ids": null, "bitrate": null}
+  },
+  "required_behaviors": [
+    "command_acknowledgement",
+    "vehicle_feedback",
+    "watchdog",
+    "emergency_stop"
+  ],
+  "can_ids": null,
+  "uart_payload_format": null,
+  "pin_assignments": null
+}

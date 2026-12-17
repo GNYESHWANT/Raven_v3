@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "channel_count": 8,
+  "mapping_status": "unconfirmed",
+  "channels": [
+    {"channel_id": "pot_01", "physical_location": null, "measurement_type": null, "adc_source": null, "calibration_min": null, "calibration_max": null, "physical_units": null, "valid_min": null, "valid_max": null},
+    {"channel_id": "pot_02", "physical_location": null, "measurement_type": null, "adc_source": null, "calibration_min": null, "calibration_max": null, "physical_units": null, "valid_min": null, "valid_max": null},
+    {"channel_id": "pot_03", "physical_location": null, "measurement_type": null, "adc_source": null, "calibration_min": null, "calibration_max": null, "physical_units": null, "valid_min": null, "valid_max": null},
+    {"channel_id": "pot_04", "physical_location": null, "measurement_type": null, "adc_source": null, "calibration_min": null, "calibration_max": null, "physical_units": null, "valid_min": null, "valid_max": null},
+    {"channel_id": "pot_05", "physical_location": null, "measurement_type": null, "adc_source": null, "calibration_min": null, "calibration_max": null, "physical_units": null, "valid_min": null, "valid_max": null},
+    {"channel_id": "pot_06", "physical_location": null, "measurement_type": null, "adc_source": null, "calibration_min": null, "calibration_max": null, "physical_units": null, "valid_min": null, "valid_max": null},
+    {"channel_id": "pot_07", "physical_location": null, "measurement_type": null, "adc_source": null, "calibration_min": null, "calibration_max": null, "physical_units": null, "valid_min": null, "valid_max": null},
+    {"channel_id": "pot_08", "physical_location": null, "measurement_type": null, "adc_source": null, "calibration_min": null, "calibration_max": null, "physical_units": null, "valid_min": null, "valid_max": null}
+  ],
+  "encoder_assumption": false
+}

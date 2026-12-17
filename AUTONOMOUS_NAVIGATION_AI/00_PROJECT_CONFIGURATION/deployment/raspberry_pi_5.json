@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "platform": "raspberry_pi_5",
+  "operating_system": "Linux",
+  "hardware_required": true,
+  "separate_perception_and_navigation_enabled": true,
+  "approved_models_only": true
+}
